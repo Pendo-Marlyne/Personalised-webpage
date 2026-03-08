@@ -16,7 +16,9 @@ This project creates an interactive personalized webpage where users input their
 - JavaScript for logic and localStorage
 
 ## Deployment
-Hosted on GitHub Pages: [Link to GitHub Pages] (replace with actual link after deployment)
+Hosted on GitHub Pages: 
 
 ## Version Control
 Managed with Git. See commit history for changes.
+<img width="1240" height="849" alt="image" src="https://github.com/user-attachments/assets/5a56a0d8-46f8-42d2-90b6-31e3b15f8f9e" />
+
