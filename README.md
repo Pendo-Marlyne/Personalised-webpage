@@ -18,7 +18,7 @@ The page is styled using Tailwind CSS and custom CSS for visual appeal.
 - JavaScript for logic and localStorage
 
 ## Deployment
-Hosted on GitHub Pages: 
+Hosted on GitHub Pages: https://pendo-marlyne.github.io/Personalised-webpage/
 
 ## Version Control
 Managed with Git. See commit history for changes.
