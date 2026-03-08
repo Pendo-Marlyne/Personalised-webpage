@@ -2,7 +2,9 @@
 # Personalized Webpage Project
 
 ## Description
-This project creates an interactive personalized webpage where users input their name and age, which is stored in localStorage. It displays a personalized greeting, age in months, conditional adult content message, and repeats a motivational quote five times. The page is styled using Tailwind CSS and custom CSS for visual appeal.
+This project creates an interactive personalized webpage where users input their name and age, which is stored in localStorage.
+It displays a personalized greeting, age in months, conditional adult content message, and shows various motivational quotes. 
+The page is styled using Tailwind CSS and custom CSS for visual appeal.
 
 ## Setup Instructions
 1. Clone the repository: `git clone <repo-url>https://github.com/Pendo-Marlyne/Personalised-webpage.git
