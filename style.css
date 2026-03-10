@@ -1,0 +1,78 @@
+
+body {
+    background-color: #d80feb;
+    font-family: sans-serif;
+}
+
+.container {
+    background-color: rgb(228, 45, 188);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: 0 auto;
+    padding: 1.5rem;
+    max-width: 32rem;
+}
+
+#userForm {
+    background-color: rgb(217, 69, 236);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    margin-bottom: 1.5rem;
+}
+
+#userForm input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #a31e77;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+#userForm button {
+    background-color: #3b82f6;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#userForm button:hover {
+    background-color: #2563eb;
+}
+
+#greeting {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+#ageInMonths {
+    font-size: 1.125rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+#adultContent {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+#quotes {
+    background-color: black;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(230, 115, 214, 0.877);
+}
+
+.quote {
+    margin-bottom: 1rem;
+    font-style: italic;
+    color: #aa135e;
+}

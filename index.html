@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized Webpage</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+     href="style.css">
+</head>
+<body class="bg-gray-100 font-sans">
+    <div class="container mx-auto p-6 max-w-lg">
+        <h1 class="text-3xl font-bold mb-6 text-center text-blue-600">Personalized Webpage</h1>
+        
+
+        <form id="userForm" class="bg-white p-6 rounded-lg shadow-md mb-6">
+            <div class="mb-4">
+                <label for="name" class="block text-gray-700">Name:</label>
+                <input type="text" id="name" class="w-full p-2 border border-gray-300 rounded" required>
+            </div>
+            <div class="mb-4">
+                <label for="age" class="block text-gray-700">Age:</label>
+                <input type="number" id="age" class="w-full p-2 border border-gray-300 rounded" required min="0">
+            </div>
+            <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Submit</button>
+        </form>
+        
+        <div id="greeting" class="text-xl font-semibold mb-4 text-center"></div>
+    
+        <div id="ageInMonths" class="text-lg mb-4 text-center"></div>
+        
+        <div id="adultContent" class="bg-white p-6 rounded-lg shadow-md mb-6"></div>
+    
+        <div id="quotes" class="bg-white p-6 rounded-lg shadow-md"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
